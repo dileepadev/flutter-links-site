@@ -11,7 +11,7 @@ class DataValues {
       'So, feel free to connect with me via any of the platforms listed below, and I\'d love to invite you to visit these profiles.';
   static const String appDeveloper = 'Dileepa Bandara';
   static const String appPackage = 'dev.dileepabandara.links';
-  static const String appVersion = '1.2.0';
+  static const String appVersion = '1.2.1';
   static const String appBuildNumber = '1';
 
   // Web domains
